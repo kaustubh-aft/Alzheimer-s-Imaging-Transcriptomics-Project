@@ -1,0 +1,21 @@
+{
+  "max_absolute_summary_differences": {
+    "observed": 0.0,
+    "median": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "absolute_median_gap": 0.0
+  },
+  "criterion_agreement": {
+    "interval_pass": true,
+    "tolerance_pass": true,
+    "pass": true
+  },
+  "decision_agreement": {
+    "alternative_matching": true,
+    "spatial_fit_pass": true,
+    "below_upper_endpoint": true,
+    "verdict": true,
+    "blockers": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "seed": 20261211,
+  "stream_keys": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "python": "3.12.14",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "pandas": "2.2.3",
+  "protocol_sha256": "205dbd04d80ef8323a8129c32e83fa1c37ca73f085d8375fd7ca051b45cbbc96",
+  "fit": 3.4375,
+  "below_upper_endpoint": true,
+  "spatial_fit_pass": false,
+  "replicates": 4000,
+  "draws": 9999,
+  "alternative_matching": {
+    "target": 0.5005466640978398,
+    "scale": 8.0,
+    "achieved": 0.8114018410048529,
+    "absolute_gap": 0.31085517690701314,
+    "passes": false
+  },
+  "integrity": "pass",
+  "blockers": [
+    "rank_spatial_fit",
+    "alternative_kernel_matching"
+  ],
+  "verdict": "no-go",
+  "simulated_false_positive_rates": {
+    "status": "not_run",
+    "replicates_completed": 0
+  },
+  "known_parameter_control": "not_run",
+  "observed_associations": "not_run"
+}

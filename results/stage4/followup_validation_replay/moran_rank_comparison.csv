@@ -1,0 +1,3 @@
+analysis,parcels,weights_sum,observed,latent_moran_median,matched_moran_median,matched_lower,matched_upper,signed_observed_minus_median,max_paired_moran_difference,draws_with_rank_changes,latent_draws_with_ties,matched_draws_with_ties,observed_tied_entries
+primary,34,178,0.2845177294615497,0.4847220195534802,0.4847220195534802,0.2270801109003356,0.7297563111046257,-0.20020429009193053,0.0,0,0,0,0
+sensitivity,33,170,0.2879325259515571,0.48140138408304495,0.48140138408304495,0.21978373702422144,0.7169182525951556,-0.19346885813148784,0.0,0,0,0,0
