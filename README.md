@@ -1,14 +1,36 @@
 # Alzheimer’s imaging-transcriptomics
 
-**Analysis closed. Both spatial-null protocols failed their prespecified checks. The biological association between Dincer signature coverage and the frozen gene-expression score remains untested.** Neither observed cross-map correlation nor any project p-value was computed. [Project status](PROJECT_STATUS.md)
+*A reproducible study of what spatial null models must preserve before a cortical association can be tested.*
 
-Stage 3 reproduced the coverage fractions and expression scores for all 34 left Desikan–Killiany parcels. The Dincer signature contained 14,157 of 149,953 eligible vertices, and all 17 zero-coverage parcels were valid observations. [Stage 3 methods and locked rotation criteria](STAGE_3_METHODS_REVIEW.md)
+> [!IMPORTANT]
+> **Analysis closed at validation.** Both spatial-null protocols failed their prespecified checks. The biological association between cortical signature coverage and normative gene expression remains untested. [Project status](PROJECT_STATUS.md)
 
-- **Signature rotations.** All 9,999 rotations preserved signature size and parcel denominators. Only 6,608 passed all three shape checks, below the required 9,000. Failures were associated with eligibility-boundary contact. The patch audit documents splits, losses, joins and relative size changes. [Gate verdict](results/stage4/gate.json) · [Geometry summary](results/stage4/geometry_summary.json) · [Patch audit](results/stage4/PATCH_AUDIT.md)
-- **Fixed-signature expression surrogates.** All four rank semivariogram bins passed for both masks. Observed-minus-surrogate-median Moran’s I was −0.200204 for 34 parcels and −0.193469 for the 33-parcel frontal-pole sensitivity, exceeding the absolute 0.150 tolerance in both. Rank matching left Moran’s I unchanged. The alternative covariance missed the one-hop target by +0.310855 against a 0.100 tolerance, stopping calibration before false-positive rates or Monte Carlo confidence bounds. [Locked follow-up protocol](results/stage4/FOLLOWUP_SPATIAL_NULL_PROTOCOL.md) · [Validation report](results/stage4/followup_validation/VALIDATION_REPORT.md) · [Per-check output](results/stage4/followup_validation/rank_fit.csv) · [Validation verdict](results/stage4/followup_validation/validation.json)
-- **Replay and edge diagnostic.** The replay reproduced all ten machine-generated validation files byte for byte. Surrogates had smaller neighboring rank differences and greater degree-weighted squared ranks. The top five negative edge contributions accounted for only 29–30% of negative edge mass. The observed map alone does not justify a replacement covariance. Independent expression maps or donor-level data could inform a separate future protocol. [Replay report](results/stage4/followup_validation_replay/REPLAY_REPORT.md) · [Byte comparison](results/stage4/followup_validation_replay/file_comparison.json) · [Replay provenance](results/stage4/followup_validation_replay/replay_provenance.json) · [Edge report](results/stage4/followup_null_diagnostic/EDGE_DIAGNOSTIC_REPORT.md) · [Edge table](results/stage4/followup_null_diagnostic/edge_contributions.csv) · [Edge provenance](results/stage4/followup_null_diagnostic/provenance.json)
+[Methods and assumptions](METHODS_AND_LIMITATIONS.md) · [Frozen inputs](results/stage2/README.md) · [Validation results](results/stage4/README.md) · [Reproduce](#reproduction)
 
-See [Methods, assumptions, and failed checks](METHODS_AND_LIMITATIONS.md) for the full decision trail, including the initial NeuroVault alignment problem and the separate failure at calibration entry.
+## From two cortical maps to a decision
+
+```mermaid
+flowchart LR
+    A["Dincer thinning signature"] --> C["34 left cortical parcels"]
+    B["AHBA expression score<br/>65 GWAS-mapped genes"] --> C
+    C --> D["Rotate the signature<br/>Check patch geometry"]
+    C --> E["Simulate expression ranks<br/>Check spatial dependence"]
+    D --> F["No-go<br/>Shape gate failed"]
+    E --> G["No-go<br/>Moran’s I and calibration entry failed"]
+    classDef input fill:#e6f5f4,stroke:#38857d,color:#153d39
+    classDef gate fill:#e9effa,stroke:#5a73a4,color:#1b2d50
+    classDef stop fill:#fff0e1,stroke:#bd7944,color:#522d14
+    class A,B input
+    class C,D,E gate
+    class F,G stop
+```
+
+| Evidence | Finding |
+| --- | --- |
+| **Frozen inputs** | The verified Dincer label contains 14,157 of 149,953 eligible vertices. All 34 expression scores reproduced. The 17 parcels with zero coverage are valid observations. [Stage 3 review](STAGE_3_METHODS_REVIEW.md) |
+| **Signature rotations** | All draws preserved signature size and parcel denominators. Only 6,608 of 9,999 passed all three shape checks, short of 9,000. The patch audit linked failures to eligibility-boundary contact. [Patch audit](results/stage4/PATCH_AUDIT.md) |
+| **Expression surrogates** | All four rank semivariogram bins passed. The signed Moran’s I gaps of −0.200204 and −0.193469 exceeded the absolute 0.150 tolerance. The alternative covariance missed the one-hop target by +0.310855 and calibration stopped at entry. [Validation report](results/stage4/followup_validation/VALIDATION_REPORT.md) |
+| **Replay and edge diagnostic** | Ten machine-generated artifacts reproduced byte for byte. The five largest negative contributions made up 29–30% of negative edge mass. The single expression map gives insufficient evidence to choose a replacement covariance. [Replay report](results/stage4/followup_validation_replay/REPLAY_REPORT.md) · [Edge diagnostic](results/stage4/followup_null_diagnostic/EDGE_DIAGNOSTIC_REPORT.md) |
 
 ## What the two nulls ask
 
