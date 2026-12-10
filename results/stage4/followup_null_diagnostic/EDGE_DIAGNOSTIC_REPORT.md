@@ -1,0 +1,40 @@
+# Expression spatial-null edge diagnostic · 10 December 2026
+
+**Decision: close the current association analysis with both no-go verdicts.** The edge audit explains the gap in the fitted diffusion model and identifies apparent hotspots, but it does not distinguish a defective adjacency approximation, a missing covariance component, or a realization of the fitted process with unusually weak neighboring rank agreement. The evidence does not identify a defensible targeted covariance revision from this one 34-parcel map.
+
+## Reproduction and provenance
+
+All 57 frozen files matched the handoff checksums. The pinned white mesh, cortex mask and annotation reproduced the original graph and hop matrices byte for byte, as well as the 34 source parcel numerators and denominators. The 17 valid zeros remain fixed. The original and replayed ten machine-generated files still match. There is no Git HEAD available in this checkout. The source script SHA-256 values, exact validation configuration, input and output fingerprints, and runtime are saved in `provenance.json`, `verified_inputs.json` and `graph_hashes.json`. The locked validation and replay runners have SHA-256 fingerprints there. The diagnostic used Python 3.12.14, NumPy 1.26.4, SciPy 1.13.1 and pandas 2.2.3 with one OpenBLAS thread. The saved draws use root seed 20261211 and diagnostic spawn key (1). No simulated field had to be regenerated. The legacy pending paragraph in the status log precedes the later completed stages. The numerical results and decisions in the handoff agree with the saved gate and validation reports.
+
+## The two statistics use identical edges
+
+The primary mask uses the 89 unordered pairs with binary adjacency 1 and hop distance 1. The sensitivity uses the 85 surviving pairs in the induced graph. All edges have equal weight within a mask, with no row normalization, self-edges, or weights from parcel size or signature coverage. The sum of the symmetric matrix entries is twice the edge count. The same 9,999 full-graph saved rank orders were mapped to the sorted frozen expression scores. Both the observed and simulated expression were ranked on the corresponding mask, subtracting the rank mean and dividing by the population SD. The frontal-pole sensitivity deletes ID 31 and recomputes ranks and scale. Prior replay checks found no latent or expression ties and identical ranks before and after matching. The degree-normalized Laplacian is used to generate simulated fields. The two diagnostics use raw binary adjacency.
+
+Write z for standardized rank and m for unordered edge count. On one edge, Moran’s I contributes zᵢzⱼ/m and the one-hop semivariogram contributes (zᵢ−zⱼ)²/(2m). Their sum is (zᵢ²+zⱼ²)/(2m). Thus for each map, **Moran’s I = degree-weighted mean squared rank − one-hop semivariance**. Equal edge weights still count a high-degree parcel multiple times. The degree-weighted squared rank can vary even with identical marginal ranks.
+
+| Mask | Observed I | Surrogate median I | Signed I gap | Observed one-hop | Surrogate median one-hop | Signed one-hop gap |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 34 parcels | 0.284518 | 0.484722 | −0.200204 | 0.651160 | 0.494557 | +0.156603 |
+| 33 parcels | 0.287933 | 0.481401 | −0.193469 | 0.672859 | 0.499113 | +0.173746 |
+
+Both metrics fell within their locked simulation intervals. The one-hop absolute gaps passed the 0.20 tolerance while Moran’s I failed the 0.15 tolerance. The difference also reflects the lower observed endpoint energy. Compared with the ensemble **means**, the exact gap identity is −0.199282 = −0.049236 − 0.150046 for the primary and −0.190296 = −0.023363 − 0.166933 for sensitivity. Thus larger observed rank differences between neighbors explain most of the mean Moran deficit, with lower degree-weighted squared ranks adding to it. Separate marginal medians generally come from different draws and cannot be subtracted to give an exact decomposition.
+
+## Where the gap lies
+
+For the exact reported median gap, subtract the edge products in the draw at the median of *global* surrogate Moran’s I from the observed edge products. Use the archived global values to select the median, with stable original draw order for ties. Draw 6518 supplies the primary median and draw 3031 supplies the sensitivity median. Edge sums reconcile to −0.2002042901 and −0.1934688581 respectively. These are snapshots and the two median draw IDs differ. For stable descriptive localization, also subtract each edge’s surrogate mean across all 9,999 draws. Those edge contributions reconcile to the observed-minus-mean gaps above. Parcel tables split each incident edge’s contribution equally between its two endpoints. They also reconcile to the global gap.
+
+| Mask | Edges with negative mean gap | Top five share of negative edge mass | Parcels with negative mean gap |
+| --- | ---: | ---: | ---: |
+| 34 parcels | 54/89 | 28.8% | 25/34 |
+| 33 parcels | 49/85 | 30.3% | 24/33 |
+
+Temporal pole links to middle temporal, fusiform and inferior temporal were the three largest mean deficits in both masks. Posterior deficits also involved precuneus, paracentral, posterior cingulate and isthmus cingulate. Many edges offset those deficits with positive contributions. In both masks 41 edges were lower than their simulated counterpart in a majority of draws, so a broadly distributed **mean** deficit need not imply that most edges were low in a typical draw. The four frontal-pole incident edges sum to only −0.00405 in the primary mean decomposition. Removing that parcel also changes the ranks and normalization of retained parcels. The sensitivity confirms that the deficit persists under that operation. Local contributions describe the ensemble and have no individual inferential threshold.
+
+## Earliest supported source of each failure
+
+- **Main diffusion model.** The fit minimizes four semivariogram discrepancies and does not fit Moran’s I or degree-weighted endpoint energy. The saved template at the chosen scale already predicts a mean one-hop value of 0.500547, below the observed 0.651160. The independent diagnostic mean is 0.501114. The excessive local smoothness is therefore already evident in the fitted rank-space prediction. The replay establishes that monotone matching changes neither the ranks nor Moran’s I. Pair equality, weights, normalization, and per-draw global reconstructions provide no evidence of a code discrepancy. The selected covariance and fitting objective jointly produce the mismatch. The data do not separate limits of this one-scale covariance family from the trade-offs of this fitting objective or sampling variability.
+- **Alternative covariance.** On the locked scale grid, its closest predicted mean one-hop semivariance was 0.811402 at scale 8, above the 0.500547 diffusion template target by +0.310855. This is a mismatch in calibration scenario construction at the upper end of the prespecified search. It compares two template means. The saved grid does not establish attainable values outside that grid. This failure says nothing about the main model’s false-positive rate, which was never estimated.
+
+The diffuse and partly offsetting gaps give no defensible basis to reweight specific edges or assign special covariance to particular parcels. A graph-wide extra parameter could lower neighboring similarity, but the local residuals do not identify which component to add or show that it would preserve the other distance bins. An independent expression map or an anatomical rationale that specifies weights without using these residuals could distinguish those explanations. With the present evidence, no replacement protocol is proposed. Neither a replacement fit nor a cross-map association or project p-value was calculated.
+
+Reproduce the tables from the project root in the pinned Stage 2 environment with `OPENBLAS_NUM_THREADS=1 python -B scripts/diagnose_followup_edges.py`. The script verifies the frozen inputs and rebuilds the graph before analyzing all saved draws.

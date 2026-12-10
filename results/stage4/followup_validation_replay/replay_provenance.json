@@ -1,0 +1,213 @@
+{
+  "runner_sha256": "15a061e401ac9f0baf5591e4ab5fc037ab9a0b05c1ee4cf51107dc59378ad03e",
+  "original_runner_revision": "unrecorded",
+  "git_head": null,
+  "invocation": "import project runner, redirect OUT, call unmodified main",
+  "dependencies_original": {
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1"
+  },
+  "dependencies_replay": {
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "nibabel": "5.3.2"
+  },
+  "runtime": {
+    "executable": "/workspace/work/stage2/venv/bin/python",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "blas": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/workspace/work/stage2/venv/lib/python3.12/site-packages/scipy.libs/libopenblasp-r0-01191904.3.27.so",
+        "version": "0.3.27",
+        "threading_layer": "pthreads",
+        "architecture": "Zen"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/workspace/work/stage2/venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+        "version": "0.3.23.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Zen"
+      }
+    ],
+    "openblas_num_threads": "1"
+  },
+  "diagnostics_seed_key": [
+    1
+  ],
+  "ordered_parcel_keys": [
+    [
+      1,
+      "L"
+    ],
+    [
+      2,
+      "L"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      4,
+      "L"
+    ],
+    [
+      5,
+      "L"
+    ],
+    [
+      6,
+      "L"
+    ],
+    [
+      7,
+      "L"
+    ],
+    [
+      8,
+      "L"
+    ],
+    [
+      9,
+      "L"
+    ],
+    [
+      10,
+      "L"
+    ],
+    [
+      11,
+      "L"
+    ],
+    [
+      12,
+      "L"
+    ],
+    [
+      13,
+      "L"
+    ],
+    [
+      14,
+      "L"
+    ],
+    [
+      15,
+      "L"
+    ],
+    [
+      16,
+      "L"
+    ],
+    [
+      17,
+      "L"
+    ],
+    [
+      18,
+      "L"
+    ],
+    [
+      19,
+      "L"
+    ],
+    [
+      20,
+      "L"
+    ],
+    [
+      21,
+      "L"
+    ],
+    [
+      22,
+      "L"
+    ],
+    [
+      23,
+      "L"
+    ],
+    [
+      24,
+      "L"
+    ],
+    [
+      25,
+      "L"
+    ],
+    [
+      26,
+      "L"
+    ],
+    [
+      27,
+      "L"
+    ],
+    [
+      28,
+      "L"
+    ],
+    [
+      29,
+      "L"
+    ],
+    [
+      30,
+      "L"
+    ],
+    [
+      31,
+      "L"
+    ],
+    [
+      32,
+      "L"
+    ],
+    [
+      33,
+      "L"
+    ],
+    [
+      34,
+      "L"
+    ]
+  ],
+  "max_absolute_per_draw_statistic_difference": 0.0,
+  "original_artifact_sha256": {
+    "rank_fit.csv": "ec4b96ff8271eb679e140fbd0e8fcc6bff5524e512dbe4899f923ea5f8566189",
+    "calibration_kernel_grid.csv": "bd697bac6859341002d3b004fcf39815218f00689b484bed9f0a1ed097776311",
+    "validation.json": "e16d1442766f84f954d3146e6fc14eeec67a5b48a4de133598035db08c608775",
+    "VALIDATION_REPORT.md": "9e1f200440ce4acada9cf842c6334e5b311059225c3a15e33558053126741849",
+    "hops.csv": "e22cc78f253127a0e79d73f777fdd75808878c0793186f66ecdecb09af5ee165",
+    "verified_inputs.json": "157f24f2f6a95d8b92e3cdd26334597e0c16e9bd32361b2b519637c1a824b995",
+    "adjacency.csv": "7319641921c3df1760f3ea38f5ec61c4b2b66d385c139a5648358e3e85540e57",
+    "rank_fit_diagnostic_statistics.npy": "ebd7a7d8e8b0b97eec567f18335dd91ca9aa4d8b0931ab816a45e6165f95bc51",
+    "observed_fit_diagnostic_orders.npy": "75ac73c2a41c0514631dcca0bda67a35a9f60cf4d4cadbb9a1b38d20f5237f2d",
+    "graph_hashes.json": "b63e510decaf1d3576c4b1ccedd3f57e5762a0d638dc1f1595ceedba01ee4c3e",
+    "fit_profile.csv": "3365cb3b43677fd2ec105f16e6507725997cef0be5a5b2955b7bb8192b2a5ae8"
+  },
+  "replay_generated_artifact_sha256": {
+    "rank_fit.csv": "ec4b96ff8271eb679e140fbd0e8fcc6bff5524e512dbe4899f923ea5f8566189",
+    "calibration_kernel_grid.csv": "bd697bac6859341002d3b004fcf39815218f00689b484bed9f0a1ed097776311",
+    "validation.json": "e16d1442766f84f954d3146e6fc14eeec67a5b48a4de133598035db08c608775",
+    "hops.csv": "e22cc78f253127a0e79d73f777fdd75808878c0793186f66ecdecb09af5ee165",
+    "verified_inputs.json": "157f24f2f6a95d8b92e3cdd26334597e0c16e9bd32361b2b519637c1a824b995",
+    "adjacency.csv": "7319641921c3df1760f3ea38f5ec61c4b2b66d385c139a5648358e3e85540e57",
+    "rank_fit_diagnostic_statistics.npy": "ebd7a7d8e8b0b97eec567f18335dd91ca9aa4d8b0931ab816a45e6165f95bc51",
+    "observed_fit_diagnostic_orders.npy": "75ac73c2a41c0514631dcca0bda67a35a9f60cf4d4cadbb9a1b38d20f5237f2d",
+    "graph_hashes.json": "b63e510decaf1d3576c4b1ccedd3f57e5762a0d638dc1f1595ceedba01ee4c3e",
+    "fit_profile.csv": "3365cb3b43677fd2ec105f16e6507725997cef0be5a5b2955b7bb8192b2a5ae8"
+  }
+}

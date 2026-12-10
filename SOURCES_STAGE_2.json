@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "file": "donor9861.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "9861",
+      "version": "Well-known file 178238387",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178238387",
+      "retrieved_on": "2026-12-10",
+      "bytes": 425988059,
+      "sha256": "9f2cf54e86b0f2e25b051b008162d86434aa3b2df42c9a9f519be364eff2f867"
+    },
+    {
+      "file": "donor10021.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "10021",
+      "version": "Well-known file 178238373",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178238373",
+      "retrieved_on": "2026-12-10",
+      "bytes": 400957002,
+      "sha256": "20453f74fd0fd8ad28b8bb448d9efeae3921960ea4599fcf476bb4f34c69d066"
+    },
+    {
+      "file": "donor12876.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "12876",
+      "version": "Well-known file 178238359",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178238359",
+      "retrieved_on": "2026-12-10",
+      "bytes": 166233851,
+      "sha256": "2fb38dfd98615b9612c5c71a0ba50907afa573bfbbd64c2142a583e49cea9d41"
+    },
+    {
+      "file": "donor14380.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "14380",
+      "version": "Well-known file 178238316",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178238316",
+      "retrieved_on": "2026-12-10",
+      "bytes": 241359585,
+      "sha256": "5c1e25b753d13165adc10fdc3169a33b6d5a8bb16032bc4b6a099af593996ca2"
+    },
+    {
+      "file": "donor15496.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "15496",
+      "version": "Well-known file 178238266",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178238266",
+      "retrieved_on": "2026-12-10",
+      "bytes": 216077630,
+      "sha256": "134280ecf17c3648e58d0884b315e3a41432754553054da3a680f5d8f7159f72"
+    },
+    {
+      "file": "donor15697.zip",
+      "source": "Allen Human Brain Atlas normalized microarray",
+      "donor": "15697",
+      "version": "Well-known file 178236545",
+      "url": "https://human.brain-map.org/api/v2/well_known_file_download/178236545",
+      "retrieved_on": "2026-12-10",
+      "bytes": 230640408,
+      "sha256": "0f81bfa8900d601d6076458e7b5437d2e50e8a8a0e2d0fc266808d03fd0f86a6"
+    },
+    {
+      "file": "bellenguez_supp.xlsx",
+      "source": "Bellenguez et al., Nature Genetics 2022, Supplementary Table 5",
+      "version": "doi:10.1038/s41588-022-01024-z, MOESM4; GWAS Catalog GCST90027158",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01024-z/MediaObjects/41588_2022_1024_MOESM4_ESM.xlsx",
+      "retrieved_on": "2026-12-10",
+      "bytes": 930541,
+      "sha256": "6fdf437222b307fdfb7a5d1a6fbf7cfd725f92daabb2a5a9106553a01b74f83b"
+    }
+  ],
+  "expression_atlas": {
+    "manifest": "SOURCES.json",
+    "files": [
+      "atlas-desikankilliany.nii.gz",
+      "atlas-desikankilliany.csv"
+    ]
+  },
+  "outcome_sources": "SOURCES_STAGE_1B.json",
+  "abagen_resources": {
+    "corrected_mni_coordinates.csv.gz": {
+      "bytes": 109586,
+      "sha256": "14e785f988cff4f84260f69cbfead02067c67a7f25fd7724bab0b06d03ff6e43"
+    },
+    "reannotated.csv.gz": {
+      "bytes": 504712,
+      "sha256": "80ef7f8b893a823dd20cae12d7bc379ff813f1e8255b46a805b375771e9b7866"
+    }
+  },
+  "future_spatial_null_mesh": {
+    "archive_manifest": "SOURCES_STAGE_1B.json",
+    "archive": "fsaverage-root.zip",
+    "member": "fsaverage/surf/lh.sphere",
+    "bytes": 5898546,
+    "sha256": "fddcf0eeecc6e0f62142164f7c0ac24fda1f0be8cb653d3f037970184c5ba98f"
+  },
+  "abagen_source": {
+    "commit": "dc4a007e4e902e51f97251390c8d1bbf7e58c6d3",
+    "url": "https://codeload.github.com/rmarkello/abagen/zip/dc4a007e4e902e51f97251390c8d1bbf7e58c6d3",
+    "sha256": "b4ea89312b4302efcb29c8a8be3b32e62a0df41cfbc58ecfe127eb9b48ce9d71",
+    "bytes": 4049210
+  }
+}

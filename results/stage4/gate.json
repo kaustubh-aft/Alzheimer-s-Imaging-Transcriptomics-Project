@@ -1,0 +1,9 @@
+{
+  "seed": 20261210,
+  "draws": 9999,
+  "identity_pass": true,
+  "size_pass": 9999,
+  "joint_pass": 6608,
+  "required": 9000,
+  "verdict": "no-go"
+}

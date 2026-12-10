@@ -1,0 +1,112 @@
+{
+  "git_head": null,
+  "source_configuration": {
+    "seed": 20261211,
+    "stream_keys": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "protocol_sha256": "205dbd04d80ef8323a8129c32e83fa1c37ca73f085d8375fd7ca051b45cbbc96",
+    "fit": 3.4375,
+    "below_upper_endpoint": true,
+    "spatial_fit_pass": false,
+    "replicates": 4000,
+    "draws": 9999,
+    "alternative_matching": {
+      "target": 0.5005466640978398,
+      "scale": 8.0,
+      "achieved": 0.8114018410048529,
+      "absolute_gap": 0.31085517690701314,
+      "passes": false
+    },
+    "integrity": "pass",
+    "blockers": [
+      "rank_spatial_fit",
+      "alternative_kernel_matching"
+    ],
+    "verdict": "no-go",
+    "simulated_false_positive_rates": {
+      "status": "not_run",
+      "replicates_completed": 0
+    },
+    "known_parameter_control": "not_run",
+    "observed_associations": "not_run"
+  },
+  "regenerated_draws": 0,
+  "python": "3.12.14",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scipy": "1.13.1",
+  "blas": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/workspace/work/stage2/venv/lib/python3.12/site-packages/scipy.libs/libopenblasp-r0-01191904.3.27.so",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "Zen"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/workspace/work/stage2/venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+      "version": "0.3.23.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Zen"
+    }
+  ],
+  "code_and_protocol_sha256": {
+    "scripts/diagnose_followup_edges.py": "7508adece34d158f6e3b8f2d4849bb8e180ffc61de5f3976e028c05b2259a4af",
+    "scripts/validate_followup_spatial_null.py": "15a061e401ac9f0baf5591e4ab5fc037ab9a0b05c1ee4cf51107dc59378ad03e",
+    "scripts/replay_followup_validation.py": "07240c419b57c8ed054c9e5b40d9b4e61659e17997c4ce4339097263eaa60c1a",
+    "scripts/run_stage4_geometry.py": "8d5510fea0f1270aa9ed74f513d055fe472deee4bdfe442ba0762cda9efa22c3",
+    "scripts/audit_stage_1b.py": "2fd297a3b911b8342370a368a0962ebf4f9761967f025f16f1619593d83d8c03",
+    "results/stage4/FOLLOWUP_SPATIAL_NULL_PROTOCOL.md": "205dbd04d80ef8323a8129c32e83fa1c37ca73f085d8375fd7ca051b45cbbc96"
+  },
+  "validation_artifact_sha256": {
+    "results/stage4/followup_validation/VALIDATION_REPORT.md": "9e1f200440ce4acada9cf842c6334e5b311059225c3a15e33558053126741849",
+    "results/stage4/followup_validation/adjacency.csv": "7319641921c3df1760f3ea38f5ec61c4b2b66d385c139a5648358e3e85540e57",
+    "results/stage4/followup_validation/calibration_kernel_grid.csv": "bd697bac6859341002d3b004fcf39815218f00689b484bed9f0a1ed097776311",
+    "results/stage4/followup_validation/fit_profile.csv": "3365cb3b43677fd2ec105f16e6507725997cef0be5a5b2955b7bb8192b2a5ae8",
+    "results/stage4/followup_validation/graph_hashes.json": "b63e510decaf1d3576c4b1ccedd3f57e5762a0d638dc1f1595ceedba01ee4c3e",
+    "results/stage4/followup_validation/hops.csv": "e22cc78f253127a0e79d73f777fdd75808878c0793186f66ecdecb09af5ee165",
+    "results/stage4/followup_validation/observed_fit_diagnostic_orders.npy": "75ac73c2a41c0514631dcca0bda67a35a9f60cf4d4cadbb9a1b38d20f5237f2d",
+    "results/stage4/followup_validation/rank_fit.csv": "ec4b96ff8271eb679e140fbd0e8fcc6bff5524e512dbe4899f923ea5f8566189",
+    "results/stage4/followup_validation/rank_fit_diagnostic_statistics.npy": "ebd7a7d8e8b0b97eec567f18335dd91ca9aa4d8b0931ab816a45e6165f95bc51",
+    "results/stage4/followup_validation/validation.json": "e16d1442766f84f954d3146e6fc14eeec67a5b48a4de133598035db08c608775",
+    "results/stage4/followup_validation/verified_inputs.json": "157f24f2f6a95d8b92e3cdd26334597e0c16e9bd32361b2b519637c1a824b995",
+    "results/stage4/followup_validation_replay/REPLAY_REPORT.md": "0e73c607abd42263a3022242c8c0344e220a0e4be21b0dba09b21e7d712e3840",
+    "results/stage4/followup_validation_replay/adjacency.csv": "7319641921c3df1760f3ea38f5ec61c4b2b66d385c139a5648358e3e85540e57",
+    "results/stage4/followup_validation_replay/calibration_kernel_grid.csv": "bd697bac6859341002d3b004fcf39815218f00689b484bed9f0a1ed097776311",
+    "results/stage4/followup_validation_replay/file_comparison.json": "e97ecb4248da328fa26f799a2dad5547cfd5e91d4b90b814618c1643c6874731",
+    "results/stage4/followup_validation_replay/fit_profile.csv": "3365cb3b43677fd2ec105f16e6507725997cef0be5a5b2955b7bb8192b2a5ae8",
+    "results/stage4/followup_validation_replay/graph_hashes.json": "b63e510decaf1d3576c4b1ccedd3f57e5762a0d638dc1f1595ceedba01ee4c3e",
+    "results/stage4/followup_validation_replay/hops.csv": "e22cc78f253127a0e79d73f777fdd75808878c0793186f66ecdecb09af5ee165",
+    "results/stage4/followup_validation_replay/moran_rank_comparison.csv": "33490626b6f626339198d496d15cbd1a8306a70e140d0692414250732c0d8bd2",
+    "results/stage4/followup_validation_replay/observed_fit_diagnostic_orders.npy": "75ac73c2a41c0514631dcca0bda67a35a9f60cf4d4cadbb9a1b38d20f5237f2d",
+    "results/stage4/followup_validation_replay/rank_fit.csv": "ec4b96ff8271eb679e140fbd0e8fcc6bff5524e512dbe4899f923ea5f8566189",
+    "results/stage4/followup_validation_replay/rank_fit_diagnostic_statistics.npy": "ebd7a7d8e8b0b97eec567f18335dd91ca9aa4d8b0931ab816a45e6165f95bc51",
+    "results/stage4/followup_validation_replay/replay_provenance.json": "cf101e371dbb73add8104a61ec5fea7a0369200fde2e6fc5a228424029492fb6",
+    "results/stage4/followup_validation_replay/summary_comparison.json": "3d874f55593719b925e53242f8afb26881deca402d99108cba533cb2a9f5b19c",
+    "results/stage4/followup_validation_replay/validation.json": "e16d1442766f84f954d3146e6fc14eeec67a5b48a4de133598035db08c608775",
+    "results/stage4/followup_validation_replay/verified_inputs.json": "157f24f2f6a95d8b92e3cdd26334597e0c16e9bd32361b2b519637c1a824b995"
+  }
+}

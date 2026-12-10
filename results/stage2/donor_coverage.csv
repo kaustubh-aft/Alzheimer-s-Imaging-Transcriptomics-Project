@@ -1,0 +1,7 @@
+donor,input_samples_all_structures,matched_left_cortical_samples,sampled_left_cortical_parcels,unsampled_left_cortical_parcels,missing_values_in_sampled_parcels
+9861,946,208,32,2,0
+10021,893,175,32,2,0
+12876,363,163,33,1,0
+14380,529,231,33,1,33
+15496,470,218,32,2,32
+15697,501,229,33,1,0

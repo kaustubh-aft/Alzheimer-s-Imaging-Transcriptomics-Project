@@ -1,0 +1,103 @@
+{
+  "metric_order": [
+    "moran_i",
+    "one_hop",
+    "endpoint_energy"
+  ],
+  "analyses": [
+    {
+      "analysis": "primary",
+      "edges": 89,
+      "median_draw_id": 6518,
+      "observed": [
+        0.28451772946154974,
+        0.6511600758791768,
+        0.9356778053407263
+      ],
+      "ensemble_medians": [
+        0.48472201955348015,
+        0.4945571282649934,
+        0.9848241645994457
+      ],
+      "ensemble_means": [
+        0.4838001412865641,
+        0.5011138265438949,
+        0.9849139678304603
+      ],
+      "median_moran_draw": [
+        0.48472201955348015,
+        0.5282358091346854,
+        1.0129578286881662
+      ],
+      "median_gap_concentration": {
+        "negative_count": 46,
+        "positive_count": 43,
+        "negative_mass": 0.5665839778199329,
+        "positive_mass": 0.36637968772800245,
+        "top5_negative_share": 0.29782631090965284
+      },
+      "mean_gap_concentration": {
+        "negative_count": 54,
+        "positive_count": 35,
+        "negative_mass": 0.43000670123921775,
+        "positive_mass": 0.23072428941420337,
+        "top5_negative_share": 0.28791010574825693
+      },
+      "mean_parcel_gap_concentration": {
+        "negative_count": 25,
+        "positive_count": 9,
+        "negative_mass": 0.2720579018357111,
+        "positive_mass": 0.07277549001069666,
+        "top5_negative_share": 0.4608201012671016
+      },
+      "edge_count_below_majority": 41
+    },
+    {
+      "analysis": "sensitivity",
+      "edges": 85,
+      "median_draw_id": 3031,
+      "observed": [
+        0.28793252595155716,
+        0.6728589965397923,
+        0.9607915224913492
+      ],
+      "ensemble_medians": [
+        0.481401384083045,
+        0.4991133217993079,
+        0.9832396193771623
+      ],
+      "ensemble_means": [
+        0.47822865764085126,
+        0.505926150573535,
+        0.9841548082143908
+      ],
+      "median_moran_draw": [
+        0.481401384083045,
+        0.4448096885813148,
+        0.9262110726643594
+      ],
+      "median_gap_concentration": {
+        "negative_count": 42,
+        "positive_count": 41,
+        "negative_mass": 0.5924740484429065,
+        "positive_mass": 0.3990051903114187,
+        "top5_negative_share": 0.29719667104686814
+      },
+      "mean_gap_concentration": {
+        "negative_count": 49,
+        "positive_count": 36,
+        "negative_mass": 0.44719872938850974,
+        "positive_mass": 0.2569025976992163,
+        "top5_negative_share": 0.30347997596912585
+      },
+      "mean_parcel_gap_concentration": {
+        "negative_count": 24,
+        "positive_count": 9,
+        "negative_mass": 0.27975821371064435,
+        "positive_mass": 0.08946208202135092,
+        "top5_negative_share": 0.4546674053293839
+      },
+      "edge_count_below_majority": 41
+    }
+  ]
+}

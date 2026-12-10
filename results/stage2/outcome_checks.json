@@ -1,0 +1,25 @@
+{
+  "parcel_count": 34,
+  "numerator_total": 14157,
+  "denominator_total": 149953,
+  "valid_zero_parcels": 17,
+  "missing_parcels": 0,
+  "alignment": {
+    "surface": "FreeSurfer fsaverage lh.white (TkReg RAS)",
+    "atlas": "FreeSurfer fsaverage lh.aparc.annot (Desikan-Killiany)",
+    "mapping": "Identity by vertex index, verified against label coordinates",
+    "surface_vertices": 163842,
+    "surface_faces": 327680,
+    "coordinate_tolerance_mm": 0.0009,
+    "maximum_coordinate_error_mm": 0.0008408089359356362,
+    "median_coordinate_error_mm": 0.0004905200198220646
+  },
+  "matches_stage_1b": true,
+  "planned_null_mesh": {
+    "same_face_indices": true,
+    "vertices": 163842,
+    "faces": 327680,
+    "minimum_radius": 99.99226301655241,
+    "maximum_radius": 100.00803908610621
+  }
+}

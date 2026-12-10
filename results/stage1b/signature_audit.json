@@ -1,0 +1,53 @@
+{
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "nibabel": "5.3.2"
+  },
+  "random_seed": null,
+  "source_label_header": "#!ascii label  , from subject fsaverage vox2ras=TkReg",
+  "representation": "Thresholded left-hemisphere membership label",
+  "alignment": {
+    "surface": "FreeSurfer fsaverage lh.white (TkReg RAS)",
+    "atlas": "FreeSurfer fsaverage lh.aparc.annot (Desikan-Killiany)",
+    "mapping": "Identity by vertex index, verified against label coordinates",
+    "surface_vertices": 163842,
+    "surface_faces": 327680,
+    "coordinate_tolerance_mm": 0.0009,
+    "maximum_coordinate_error_mm": 0.0008408089359356362,
+    "median_coordinate_error_mm": 0.0004905200198220646
+  },
+  "coverage": {
+    "fsaverage_cortex_vertices": 149955,
+    "left_dk_cortical_vertices": 149953,
+    "eligible_cortex_vertices_outside_dk": 2,
+    "signature_vertices": 14157,
+    "signature_fraction_of_dk_vertices": 0.09440958166892292,
+    "expected_left_dk_parcels": 34,
+    "missing_atlas_labels": [],
+    "parcels_with_signature_vertices": 17,
+    "parcels_without_signature_vertices": [
+      "caudalanteriorcingulate",
+      "caudalmiddlefrontal",
+      "cuneus",
+      "inferiorparietal",
+      "lateraloccipital",
+      "lingual",
+      "paracentral",
+      "parsopercularis",
+      "parsorbitalis",
+      "parstriangularis",
+      "pericalcarine",
+      "postcentral",
+      "posteriorcingulate",
+      "precentral",
+      "rostralmiddlefrontal",
+      "superiorfrontal",
+      "frontalpole"
+    ],
+    "statistics_field_unique": [
+      0.0
+    ],
+    "signed_effect_values_available": false
+  }
+}

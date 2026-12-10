@@ -1,0 +1,12 @@
+{
+  "adjacency.csv": true,
+  "calibration_kernel_grid.csv": true,
+  "fit_profile.csv": true,
+  "graph_hashes.json": true,
+  "hops.csv": true,
+  "observed_fit_diagnostic_orders.npy": true,
+  "rank_fit.csv": true,
+  "rank_fit_diagnostic_statistics.npy": true,
+  "validation.json": true,
+  "verified_inputs.json": true
+}

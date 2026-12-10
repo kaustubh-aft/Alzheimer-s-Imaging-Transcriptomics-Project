@@ -1,0 +1,186 @@
+{
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "nibabel": "5.3.2"
+  },
+  "random_seed": null,
+  "map": {
+    "shape": [
+      121,
+      145,
+      121
+    ],
+    "storage_dtype": "float32",
+    "voxel_sizes": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "units": [
+      "mm",
+      "sec"
+    ],
+    "axis_codes": [
+      "L",
+      "A",
+      "S"
+    ],
+    "affine": [
+      [
+        -1.5,
+        0.0,
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        1.5,
+        0.0,
+        -126.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.5,
+        -72.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "qform_code": 2,
+    "sform_code": 2,
+    "qform_sform_agree": true,
+    "description": "SPM{T_[242.0]} - contrast 25: LOAD > OC",
+    "intent": [
+      "none",
+      [],
+      ""
+    ]
+  },
+  "atlas": {
+    "shape": [
+      146,
+      182,
+      155
+    ],
+    "storage_dtype": "uint8",
+    "voxel_sizes": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "units": [
+      "unknown",
+      "unknown"
+    ],
+    "axis_codes": [
+      "R",
+      "A",
+      "S"
+    ],
+    "affine": [
+      [
+        1.0,
+        -0.0,
+        -0.0,
+        -73.0
+      ],
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        -107.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -72.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "qform_code": 0,
+    "sform_code": 2,
+    "qform_sform_agree": null,
+    "description": "",
+    "intent": [
+      "none",
+      [],
+      ""
+    ]
+  },
+  "neurovault_reported": {
+    "id": 28271,
+    "name": "Late-onset Alzheimer's disease vs Older Controls",
+    "map_type": "T map",
+    "target_template_image": "GenericMNI",
+    "is_thresholded": false,
+    "brain_coverage": 65.7488740956658
+  },
+  "voxel_counts": {
+    "total": 2122945,
+    "finite": 2122945,
+    "nonfinite": 0,
+    "exact_zero": 1763307,
+    "positive": 15848,
+    "negative": 343790,
+    "finite_nonzero": 359638,
+    "finite_nonzero_abs_lt_0_1": 5009
+  },
+  "smallest_absolute_nonzero_t": 5.663923002430238e-05,
+  "extrema": {
+    "minimum": {
+      "t": -8.800631523132324,
+      "voxel_index": [
+        78,
+        77,
+        37
+      ],
+      "world_mm": [
+        -27.0,
+        -10.5,
+        -16.5
+      ],
+      "provisional_dk_label": "L amygdala"
+    },
+    "maximum": {
+      "t": 3.7871103286743164,
+      "voxel_index": [
+        75,
+        44,
+        57
+      ],
+      "world_mm": [
+        -22.5,
+        -60.0,
+        13.5
+      ],
+      "provisional_dk_label": "L precuneus"
+    }
+  },
+  "left_dk_overlap": {
+    "assumption": "Shared world coordinates for diagnostic resampling; no validated registration.",
+    "support_proxy": "Finite and nonzero; no separate model mask supplied with this image.",
+    "parcels_with_support": 34,
+    "parcels_with_full_field_of_view": 34,
+    "atlas_grid_minimum_fraction": 0.6007162041181737,
+    "atlas_grid_median_fraction": 0.8209203675392881,
+    "atlas_grid_maximum_fraction": 0.9968668407310705,
+    "atlas_grid_parcels_below_cutoff": {
+      "0.7": 4,
+      "0.8": 14,
+      "0.9": 25
+    }
+  }
+}
