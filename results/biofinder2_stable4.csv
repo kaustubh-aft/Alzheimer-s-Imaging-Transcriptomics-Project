@@ -1,0 +1,15 @@
+source_row,region,measure,hemisphere,ocu_minus_aload_difference_in_z_scores,p_fdr,p_fdr_age_adjusted
+SUB,Subiculum,ASHS volume,bilateral average,1.249,<.001,<.001
+DG,Dentate gyrus,ASHS volume,bilateral average,0.993,<.001,<.001
+CA1,Cornu ammonis 1,ASHS volume,bilateral average,1.122,<.001,<.001
+ERC,Entorhinal cortex,ASHS cortical thickness,bilateral average,1.598,<.001,<.001
+BA35,Brodmann area 35,ASHS cortical thickness,bilateral average,1.196,<.001,<.001
+BA36,Brodmann area 36,ASHS cortical thickness,bilateral average,0.601,<.001,<.001
+PHC,Parahippocampal cortex,ASHS cortical thickness,bilateral average,0.913,<.001,<.001
+Total HC,Total hippocampus,ASHS volume,bilateral average,1.547,<.001,<.001
+AMY,Amygdala,ASHS volume,bilateral average,1.548,<.001,<.001
+LT,Lateral temporal,DK composite cortical thickness,bilateral average,1.036,<.001,<.001
+LP,Lateral parietal,DK composite cortical thickness,bilateral average,0.754,<.001,<.001
+MP,Medial parietal,DK composite cortical thickness,bilateral average,0.849,<.001,<.001
+FL,Frontal,DK composite cortical thickness,bilateral average,0.689,<.001,<.001
+OL,Occipital,DK composite cortical thickness,bilateral average,0.276,.029,.009

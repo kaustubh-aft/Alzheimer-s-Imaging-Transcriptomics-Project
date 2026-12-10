@@ -1,0 +1,26 @@
+# Stage 1 evidence
+
+## NeuroVault 1818
+
+| Check | Verified evidence |
+| --- | --- |
+| Source and population | Collection 1818, image 28271, original `spmT16_LOADvsOC.nii.gz`. Harper et al. (2017), Table 2, lists 29 pathologically confirmed LOAD cases and 40 older controls. The deposit defines LOAD as onset at 65 years or older. The multisite cohort is external to this project. Subject-level comparison with a second imaging cohort was outside the available data. |
+| Contrast | Cross-sectional voxel-based morphometry of modulated, 6 mm FWHM-smoothed grey-matter volume. The image is linked to Figure 1, the case–control grey-matter panel. The paper describes the GLM using all 259 scans, with group, imaging site, field strength, sex, age at scan and intracranial volume. |
+| Statistic and sign | The NIfTI description is `SPM{T_[242.0]} - contrast 25: LOAD > OC`. NeuroVault identifies a T map. Negative t means lower grey-matter volume in LOAD. Positive t means higher volume in LOAD. Loss-positive orientation would use minus t in a future analysis. The statistic is standardized by its voxelwise standard error, with no direct volume units. |
+| Threshold | The paper explicitly describes the NeuroVault deposits as unthresholded statistical maps. The API has `is_thresholded: false`. The image contains 5,009 nonzero voxels with absolute t below 0.1, down to 0.0000566. Figure 1 displays results at peak-height FWE p < 0.001. |
+| Coordinate space | NeuroVault says `GenericMNI`. The image is 121 × 145 × 121, 1.5 mm isotropic, with LAS voxel axes and matching qform/sform, both coded `aligned`. Harper et al. describe an initial rigid alignment to ICBM152 followed by study-specific DARTEL registration. The paper and supplement do not identify a final DARTEL-to-standard transform or exact target template for the deposit. The affine alone cannot establish the anatomical registration. |
+| Coverage | The NIfTI contains 2,122,945 finite voxels, including 1,763,307 exact zeros, 343,790 negative and 15,848 positive. Nonzero t ranges from −8.801 to +3.787. Outside-mask zeros are expected from the paper's grey-matter masking procedure. The contrast deposit does not provide a separate model mask, so finite and nonzero is used only as a footprint proxy. NeuroVault reports 65.75% brain coverage using its own metric. |
+| Left DK overlap | Used the public abagen Desikan–Killiany 1 mm volume and filtered its lookup to 34 left cortical rows, excluding the hippocampus and other subcortex. Nearest-neighbour resampling of the map footprint into atlas coordinates gives 34/34 parcels with full field of view and some support. Coverage ranges from 60.1% to 99.7% with a median of 82.1%. Four parcels are below 70%, 14 below 80%, and 25 below 90%. These cutoffs describe the distribution and do not certify alignment. The negative peak is at (−27, −10.5, −16.5) mm and provisionally overlaps the left amygdala. |
+| Decision | **No-go for a left-DK cortical phenotype from this deposit.** Exact atlas alignment is unresolved, footprint is uneven, and the strongest reported LOAD signal includes medial temporal structures outside the cortical target. Preserve the image as an external voxelwise reference. |
+
+[NeuroVault collection](https://neurovault.org/collections/1818/) · [NeuroVault image](https://neurovault.org/images/28271/) · [Harper et al., Methods, Table 2 and Figure 1](https://doi.org/10.1136/jnnp-2016-314978) · [abagen atlas documentation](https://abagen.readthedocs.io/en/stable/user_guide/parcellations.html)
+
+## Published fallback
+
+Wuestefeld et al. (2024), supplementary Table 4, reports structural MRI contrasts in a separately recruited Swedish BioFINDER-2 cohort. The contrast uses 151 amyloid-negative older cognitively unimpaired controls (OCU) and 154 amyloid- and tau-positive amnestic LOAD participants aged at least 70 at study assessment (65 with MCI and 89 with AD dementia). The study's age and biomarker criteria differ from Harper's age-of-onset and autopsy criteria.
+
+The published column is OCU minus aLOAD. Positive differences indicate lower thickness or volume in aLOAD. The morphometry was averaged across hemispheres and standardized to a young cognitively unimpaired reference. The table includes FDR-adjusted p values with and without an age covariate. The age-adjusted column reports p values only. The five FreeSurfer DK composite thickness differences range from 0.276 for occipital to 1.036 for lateral temporal, in differences of standardized thickness scores. The other nine rows are ASHS measures. The supplement is checksum-verified and the 14 contrast rows are extracted in `results/biofinder2_stable4.csv`.
+
+**Use for bilateral regional corroboration.** The composites have no hemisphere-level estimates and cannot be expanded into 34 individual left DK values. A second screened candidate (Scientific Reports 2024) defines 68 DK labels in supplementary Table 1, but its supplementary Table 4 reports tracer uptake and lacks the required cortical MRI morphometry contrast. The full left-DK fallback remains unresolved.
+
+[Wuestefeld et al. and supplementary Table 4](https://doi.org/10.1186/s13195-024-01571-z) · [Additional candidate and supplement](https://doi.org/10.1038/s41598-024-71402-6)
