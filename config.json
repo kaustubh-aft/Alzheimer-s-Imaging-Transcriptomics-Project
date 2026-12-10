@@ -1,0 +1,6 @@
+{
+  "random_seed": null,
+  "randomness": "No stochastic operations in stage 1.",
+  "expected_left_cortical_parcels": 34,
+  "diagnostic_coverage_cutoffs": [0.7, 0.8, 0.9]
+}

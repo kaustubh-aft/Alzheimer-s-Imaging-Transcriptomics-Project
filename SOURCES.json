@@ -1,0 +1,82 @@
+[
+  {
+    "file": "collection.json",
+    "url": "https://neurovault.org/api/collections/1818/",
+    "version": "collection 1818, modified 2018-06-30T09:52:39.798915+02:00",
+    "retrieved_on": "2026-12-10",
+    "sha256": "c6675a67b5f0bbadfbc1c500754021b46be5eb71a00dda1e39e47fd2c07ed288",
+    "bytes": 5319
+  },
+  {
+    "file": "image.json",
+    "url": "https://neurovault.org/api/images/28271/",
+    "version": "image 28271, modified 2018-06-30T09:52:25.905773+02:00",
+    "retrieved_on": "2026-12-10",
+    "sha256": "37dd8b4b5e8704b023e3153b31fdf89f1c42caa9080c6e6d1656e28282b63814",
+    "bytes": 1885
+  },
+  {
+    "file": "spmT16_LOADvsOC.nii.gz",
+    "url": "https://neurovault.org/media/images/1818/spmT16_LOADvsOC.nii.gz",
+    "version": "image 28271, original deposited NIfTI",
+    "retrieved_on": "2026-12-10",
+    "sha256": "d37e7bc485f50a16d2f52a70cc119836b0d2a68539d165f01668112692cb1ad4",
+    "bytes": 1376928
+  },
+  {
+    "file": "harper.pdf",
+    "url": "https://ora.ox.ac.uk/objects/uuid:9883b80c-b3d2-4bf2-a043-73e24e430181/files/m5c6cf87c6ba5811b2619bef8cfd898e8",
+    "version": "Harper et al. (2017), published version, doi:10.1136/jnnp-2016-314978",
+    "retrieved_on": "2026-12-10",
+    "sha256": "2704aba57a484b40162468639bccfd45605c90c02adb385fcc523e3d14380c57",
+    "bytes": 2767948
+  },
+  {
+    "file": "harper_supp.pdf",
+    "url": "https://jnnp.bmj.com/content/jnnp/88/11/908/DC1/embed/inline-supplementary-material-1.pdf?download=true",
+    "version": "Harper et al. (2017), publisher supplement DC1",
+    "retrieved_on": "2026-12-10",
+    "sha256": "3a72aef2f11e5832decbdb59eb1f2aabb767c62a564382738112b24e22e11404",
+    "bytes": 204594
+  },
+  {
+    "file": "atlas-desikankilliany.nii.gz",
+    "url": "https://raw.githubusercontent.com/rmarkello/abagen/dc4a007e4e902e51f97251390c8d1bbf7e58c6d3/abagen/data/atlas-desikankilliany.nii.gz",
+    "version": "abagen commit dc4a007e4e902e51f97251390c8d1bbf7e58c6d3",
+    "retrieved_on": "2026-12-10",
+    "sha256": "0a28c93f5967f0892810219e68edb32abcaa9fd796a217096512fb0724c20d8a",
+    "bytes": 216876
+  },
+  {
+    "file": "atlas-desikankilliany.csv",
+    "url": "https://raw.githubusercontent.com/rmarkello/abagen/dc4a007e4e902e51f97251390c8d1bbf7e58c6d3/abagen/data/atlas-desikankilliany.csv",
+    "version": "abagen commit dc4a007e4e902e51f97251390c8d1bbf7e58c6d3",
+    "retrieved_on": "2026-12-10",
+    "sha256": "d061418326874d62e9c8589e6741b1cdd282887afafe56670b921b424b9cd16b",
+    "bytes": 2400
+  },
+  {
+    "file": "heterogeneity_supp.doc",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-024-71402-6/MediaObjects/41598_2024_71402_MOESM1_ESM.doc",
+    "version": "Scientific Reports (2024), supplement MOESM1, doi:10.1038/s41598-024-71402-6",
+    "retrieved_on": "2026-12-10",
+    "sha256": "d20bd6507be06914523f0bdb934e9280d680cc2231e2d3a4303762a071df963b",
+    "bytes": 167424
+  },
+  {
+    "file": "wuestefeld_supp2.docx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13195-024-01571-z/MediaObjects/13195_2024_1571_MOESM2_ESM.docx",
+    "version": "Wuestefeld et al. (2024), supplement MOESM2, sTable 4",
+    "retrieved_on": "2026-12-10",
+    "sha256": "dd2ef4de937cd8cf20f2170825804fb29c7a1f5585d50a2f8f26dd341de6b479",
+    "bytes": 3178778
+  },
+  {
+    "file": "wuestefeld.pdf",
+    "url": "https://link.springer.com/content/pdf/10.1186/s13195-024-01571-z.pdf",
+    "version": "Wuestefeld et al. (2024), published version, doi:10.1186/s13195-024-01571-z",
+    "retrieved_on": "2026-12-10",
+    "sha256": "1092f1272c2a3e154caf6311b12de112e53fb520af1fca296b22970a38f1182b",
+    "bytes": 2955848
+  }
+]

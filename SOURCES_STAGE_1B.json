@@ -1,0 +1,52 @@
+{
+  "random_seed": null,
+  "sources": [
+    {
+      "file": "dincer_2020.pdf",
+      "url": "https://escholarship.org/content/qt7f983415/qt7f983415.pdf",
+      "version": "Dincer et al. (2020), published article, DOI 10.1016/j.nicl.2020.102491, eScholarship mirror",
+      "retrieved_on": "2026-12-10",
+      "bytes": 3610977,
+      "sha256": "af208a8683c303ecd64302bd369fcd0576786901697a3264d8f0f1b33d2d3b60"
+    },
+    {
+      "file": "dincer_repo_readme.md",
+      "url": "https://raw.githubusercontent.com/benzinger-icl/ADcortsig-roi/1d3fb54cfc48d2cd0e9e8e5804173ba22bbe80e7/README.md",
+      "version": "ADcortsig-roi 1d3fb54cfc48d2cd0e9e8e5804173ba22bbe80e7",
+      "retrieved_on": "2026-12-10",
+      "bytes": 3827,
+      "sha256": "6f28d939f4d36a9455adfd7ea9dfdbc810d5364bab8ea76b3fcbe2b5bc3e51f3"
+    },
+    {
+      "file": "lh.LOAD.CortSig.label",
+      "url": "https://raw.githubusercontent.com/benzinger-icl/ADcortsig-roi/1d3fb54cfc48d2cd0e9e8e5804173ba22bbe80e7/cortical_signature_ROIs/lh.LOAD.CortSig.label",
+      "version": "ADcortsig-roi 1d3fb54cfc48d2cd0e9e8e5804173ba22bbe80e7",
+      "retrieved_on": "2026-12-10",
+      "bytes": 639841,
+      "sha256": "d822eb77dfdb9b1594af9e855482726ae2cfbd2220b0a7bab6138d1b13b60aba"
+    },
+    {
+      "file": "fsaverage-root.zip",
+      "url": "https://github.com/mne-tools/mne-data/releases/download/fsaverage-1.1/fsaverage-root.zip",
+      "version": "MNE data release fsaverage-1.1",
+      "retrieved_on": "2026-12-10",
+      "bytes": 195649271,
+      "sha256": "17b579e5102c75ce1b8b6a1194abdee9ee75aea5bcac33ad77acf3d77b232c16"
+    }
+  ],
+  "fsaverage_members": {
+    "fsaverage/label/lh.aparc.annot": {
+      "bytes": 1312250,
+      "sha256": "39b1acde9a32b4227631eb51cbcd8dff84e2138c57bf9f96d74026f2c17f1480"
+    },
+    "fsaverage/label/lh.cortex.label": {
+      "bytes": 6117569,
+      "sha256": "e08216c1a840f0c192ac63c212fbbe12efc7e9731faa64a45083a098746b928a"
+    },
+    "fsaverage/surf/lh.white": {
+      "bytes": 5898808,
+      "sha256": "c80741da738b70bc0ab1e0dcd6e8eec3d3d9f22af5812c38120a8ce4fb9fa7d3"
+    }
+  },
+  "dk_reference": "data/raw/atlas-desikankilliany.csv from Stage 1 SOURCES.json"
+}

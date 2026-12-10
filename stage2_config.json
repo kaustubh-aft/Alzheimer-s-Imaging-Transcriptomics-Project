@@ -1,0 +1,25 @@
+{
+  "preparation_seed": null,
+  "planned_spatial_null_seed": 20261210,
+  "planned_spatial_null_draws": 9999,
+  "gwas_combined_p_threshold": 5e-8,
+  "abagen": {
+    "donors": ["9861", "10021", "12876", "14380", "15496", "15697"],
+    "ibf_threshold": 0.5,
+    "probe_selection": "diff_stability",
+    "donor_probes": "aggregate",
+    "sim_threshold": null,
+    "lr_mirror": null,
+    "missing": null,
+    "tolerance": 2,
+    "sample_norm": "srs",
+    "gene_norm": "srs",
+    "norm_matched": true,
+    "norm_structures": true,
+    "region_agg": "donors",
+    "agg_metric": "mean",
+    "corrected_mni": true,
+    "reannotated": true,
+    "n_proc": 1
+  }
+}
