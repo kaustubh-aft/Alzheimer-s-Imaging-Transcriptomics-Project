@@ -1,0 +1,32 @@
+{
+  "python": "3.12.14",
+  "abagen": "0+unknown",
+  "preparation_seed": null,
+  "variants_passing_threshold": 83,
+  "variants_without_single_gene": 2,
+  "unique_candidate_genes": 76,
+  "abagen_gene_columns": 15633,
+  "matched_gene_count": 65,
+  "unmatched_genes": [
+    "CASS4",
+    "CLNK",
+    "CR1",
+    "HLA-DQA1",
+    "LILRB2",
+    "MME",
+    "PRDM7",
+    "RHOH",
+    "SCIMP",
+    "TREML2",
+    "UNC5CL"
+  ],
+  "genes_with_missing_sampled_parcels": 0,
+  "constant_matched_genes": 0,
+  "genes_in_expression_score": 65,
+  "missing_matched_expression_values": 0,
+  "missing_expression_parcels": [],
+  "matched_samples_total": 1224,
+  "score_missing_parcels": 0,
+  "joined_parcels": 34,
+  "frozen_outcome_sha256": "90b93c348aa7146761fb6d79a0f7bc2da9aa0e8064a19113fdf0e205b9cd38a9"
+}
